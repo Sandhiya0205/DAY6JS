@@ -1,0 +1,103 @@
+<script>
+    
+
+function func() {
+    console.log("running");
+}
+function process(a) {
+    a; 
+}
+
+
+process(func());
+
+function add(a,b){
+    console.log(a+b);
+    
+}
+function sum(s){
+    s;
+}
+sum(add(3,2));
+
+
+
+
+
+function mul(a,b,c){
+    return a*b*c;
+    
+}
+function r(product){
+    product;
+}
+console.log((mul(3,2,4)));
+
+
+
+
+function even(a){
+    if(a%2==0){
+        console.log("even");
+        
+    }
+    else{
+        console.log("odd");
+        
+    }
+
+    
+    
+}
+function check(callback){
+    callback;
+}
+check(even(7));
+
+function greet(name) {
+    console.log("welcome",name);
+   
+}
+
+function welcome(n) {
+   n;
+}
+
+welcome(greet("sandy"))
+
+function counter() {
+    let count = 0;
+
+    const inner =()=> {
+        count++;
+        console.log(count);
+    };
+    return inner;
+}
+
+let c = counter();
+
+c(); 
+c(); 
+c(); 
+
+const secretvalue=()=> {
+    const secret = 100; 
+
+     const inner =()=> {
+        console.log(secret);
+    };
+    return inner;
+}
+
+
+const show = secretvalue();
+show();
+
+
+
+
+
+
+
+</script>
